@@ -1,8 +1,12 @@
+{{ config(
+    adapter = 'lakecompute'
+) }}
+
 with
 
 source as (
 
-    select * from {{ source('ecom', 'raw_orders') }}
+    select * from {{ source('ecom_lake', 'raw_orders') }} where _fivetran_deleted = false
 
 ),
 
