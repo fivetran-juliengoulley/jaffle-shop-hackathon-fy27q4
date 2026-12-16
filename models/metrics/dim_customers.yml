@@ -1,0 +1,7 @@
+models:
+  - name: dim_customers
+    columns:
+      - name: last_ordered_at
+        dimension:
+          type: time
+        granularity: day

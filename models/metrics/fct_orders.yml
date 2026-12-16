@@ -1,0 +1,7 @@
+models:
+  - name: fct_orders
+    columns:
+      - name: is_drink_order
+        dimension:
+          type: categorical
+
